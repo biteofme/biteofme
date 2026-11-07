@@ -29,8 +29,6 @@
    <p align="center">
   <img width="150" height="20" src="https://imglink.cc/cdn/6qL8C0BNhG.gif">
 
-  <p align="center">
-  <sub>$\color{#ff32a7}{ㅤㅤ}$</sub>
 
 <p align="center">
  <details>
