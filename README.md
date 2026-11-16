@@ -12,7 +12,7 @@
   <p align="center">
   <img width="300" height="300" src="https://imglink.cc/cdn/NPHUDKO-7y.webp">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=501A71&width=435&lines=so+melodramatic+but+it+turns+me+on)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3f3449&width=435&lines=so+melodramatic+but+it+turns+me+on)](https://git.io/typing-svg)
 
 <p align="center">
   <sub>$\color{#3f3449}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
