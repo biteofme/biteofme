@@ -9,7 +9,7 @@
 <p align="center">
   <sub>$\color{#5d4d6b}{"ㅤIㅤwantㅤtoㅤsuckㅤyourㅤbloodㅤ"}$</sub>
 <p align="center">
-  </p><a href="https://colormytree.me/2026/01KBKBZYV25T0EBFRZVMV1FB56">@color mi tree</a> 
+  </p><a href="https://colormytree.me/2026/01KBKBZYV25T0EBFRZVMV1FB56">color mi tree</a> 
 <p align="center">
   <sub>$\color{#5d4d6b}{ㅤ}$</sub>
 
