@@ -14,6 +14,9 @@
   <sub>$\color{#5d4d6b}{ㅤ}$</sub>
 
 <p align="center">
+  <img width="300" height="300" src="https://imglink.cc/cdn/NPHUDKO-7y.webp">
+
+<p align="center">
   <sub>$\color{#3f3449}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
 
   <p align="center">
