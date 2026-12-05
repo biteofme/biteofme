@@ -1,31 +1,31 @@
   <p align="center">
-  <img width="150" height="150" src="https://imglink.cc/cdn/yYvTll1TWN.png">
+   <img src="https://imglink.cc/cdn/jPUBRxD8P-.png" width="100">
 
 <div align="center">
-<img src="https://api.visitorbadge.io/api/visitors?path=biteofme&label=bats&labelColor=%233f3449&countColor=%235d4d6b&style=flat">
+<img src="https://api.visitorbadge.io/api/visitors?path=biteofme&label=pretty guardians&labelColor=%23bda1cd&countColor=%23e9ccda&style=flat">
 
 <p align="center">
-  <sub>$\color{#3f3449}{laraㅤ}$</sub>
+  <sub>$\color{#bda1cd}{laraㅤ}$</sub>
 <p align="center">
-  <sub>$\color{#5d4d6b}{"ㅤIㅤwantㅤtoㅤsuckㅤyourㅤbloodㅤ"}$</sub>
+  <sub>$\color{#e9ccda}{"ㅤInㅤtheㅤnameㅤofㅤtheㅤmoon,ㅤi'llㅤpunishㅤyouㅤ!"}$</sub>
 <p align="center">
   </p><a href="https://colormytree.me/2026/01KBKBZYV25T0EBFRZVMV1FB56">color mi tree</a> 
 <p align="center">
-  <sub>$\color{#5d4d6b}{ㅤ}$</sub>
+  <sub>$\color{#bda1cd}{ㅤ}$</sub>
 
 <p align="center">
-  <img width="300" height="300" src="https://imglink.cc/cdn/NPHUDKO-7y.webp">
+  <img src="https://imglink.cc/cdn/G8svucFJlT.png" width="400">
 
 <p align="center">
-  <sub>$\color{#3f3449}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
+  <sub>$\color{#e9ccda}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
 
   <p align="center">
-  <sub>$\color{#5d4d6b}{ㅤㅤ}$</sub>
+  <sub>$\color{#bda1cd}{ㅤㅤ}$</sub>
 
 
 <p align="center">
  <details>
-    <summary><sub><a </sub>${\textsf{\color{#3f3449}mi awards}}$ </summary>   
+    <summary><sub><a </sub>${\textsf{\color{#e9ccda}mi awards}}$ </summary>   
     <p><sub><a </p><a href="https://github.com/Ponytowns-rewards">@ponytowns-awards</a> <a </p><a href="https://github.com/music-town">@music-town</a> <a </p><a href="https://github.com/pt-heavyfictkin">@pt-heavyfictkin</a> <a </p><a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> <a </p><a href="https://github.com/THE-TEMPIST">@THE-TEMPTIST</a> <a </p><a href="https://github.com/Knox-Event">@Knox-Event</a> <a </p><a href="https://github.com/piddlesjet">@piddlesjet</a>
     </details>
 
