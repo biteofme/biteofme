@@ -2,7 +2,7 @@
    <img src="https://imglink.cc/cdn/jPUBRxD8P-.png" width="100">
 
 <div align="center">
-<img src="https://api.visitorbadge.io/api/visitors?path=biteofme&label=pretty guardians&labelColor=%23bda1cd&countColor=%23e9ccda&style=flat">
+<img src="https://api.visitorbadge.io/api/visitors?path=biteofme&label=prettyㅤguardians&labelColor=%23bda1cd&countColor=%23e9ccda&style=flat">
 
 <p align="center">
   <sub>$\color{#bda1cd}{laraㅤ}$</sub>
