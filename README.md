@@ -17,7 +17,7 @@
   <img src="https://imglink.cc/cdn/G8svucFJlT.png" width="400">
 
 <p align="center">
-  <sub>$\color{#e9ccda}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
+  <sub>$\color{#bda1cd}{mostlyㅤofftabㅤ.ㅤw2iㅤ.ㅤaskㅤ2ㅤmootㅤ!ㅤ<3}$</sub>
 
   <p align="center">
   <sub>$\color{#bda1cd}{ㅤㅤ}$</sub>
